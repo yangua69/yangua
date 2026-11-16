@@ -1,1 +1,1 @@
-# yangua
+mgr Marcin Daniel Zieliński. psycholog. kryminolog 
